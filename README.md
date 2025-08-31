@@ -1,0 +1,2 @@
+# Tradebot
+Trade bot ekosistemi
